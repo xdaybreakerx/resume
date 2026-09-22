@@ -1,3 +1,5 @@
+
+
 # Resume
 
 Previously I hosted a resume equivalent on Read.cv, which has [since announced they are winding down](https://read.cv/a-new-chapter) their product as they are joining the team at Perplexity.
@@ -39,4 +41,4 @@ Terraform is used to provision and manage key AWS infrastructure components such
 -   AWS CloudFront
 -   AWS DynamoDB
 -   AWS Lambda
--   AWS Route 52 (or Cloudflare)
+-   AWS Route 53 (or Cloudflare)
