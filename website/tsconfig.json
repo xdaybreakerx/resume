@@ -3,15 +3,14 @@
 	"compilerOptions": {
 		"strictNullChecks": true,
 		"allowJs": true,
-		"baseUrl": ".",
 		"lib": ["es2022", "dom", "dom.iterable"],
 		"paths": {
-			"@/assets/*": ["src/assets/*"],
-			"@/components/*": ["src/components/*"],
-			"@/layouts/*": ["src/layouts/*"],
-			"@/utils": ["src/utils/index.ts"],
-			"@/types": ["src/types.ts"],
-			"@/site-config": ["src/site.config.ts"]
+			"@/assets/*": ["./src/assets/*"],
+			"@/components/*": ["./src/components/*"],
+			"@/layouts/*": ["./src/layouts/*"],
+			"@/utils": ["./src/utils/index.ts"],
+			"@/types": ["./src/types.ts"],
+			"@/site-config": ["./src/site.config.ts"]
 		},
 		"jsx": "react-jsx",
 		"jsxImportSource": "react"
