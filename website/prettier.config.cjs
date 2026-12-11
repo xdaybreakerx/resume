@@ -2,7 +2,7 @@
 module.exports = {
   // i am just using the standard config, change if you need something else
   ...require('prettier-config-standard'),
-  pluginSearchDirs: [__dirname],
+  tailwindStylesheet: './src/styles/app.css',
   plugins: [
     'prettier-plugin-astro',
     'prettier-plugin-tailwindcss'
