@@ -1,0 +1,29 @@
+version: 2
+updates:
+    - package-ecosystem: npm
+      directory: /website
+      schedule:
+          interval: weekly
+          day: monday
+      groups:
+          website-compatible-updates:
+              applies-to: version-updates
+              update-types:
+                  - minor
+                  - patch
+      ignore:
+          - dependency-name: typescript
+            versions:
+                - ">=7.0.0"
+
+    - package-ecosystem: github-actions
+      directory: /
+      schedule:
+          interval: weekly
+          day: monday
+      groups:
+          actions-compatible-updates:
+              applies-to: version-updates
+              update-types:
+                  - minor
+                  - patch
