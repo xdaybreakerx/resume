@@ -19,7 +19,7 @@
 		"@types/react": "^19.3.3",
 		"@types/react-dom": "^19.3.0",
 		"@vercel/analytics": "^2.0.1",
-		"astro": "^7.5.0",
+		"astro": "^7.5.4",
 		"astro-expressive-code": "^0.44.4",
 		"astro-icon": "^1.2.0",
 		"clsx": "^2.1.1",
@@ -37,7 +37,7 @@
 	"devDependencies": {
 		"@tailwindcss/typography": "^0.5.20",
 		"@tailwindcss/vite": "^4.3.5",
-		"@typescript-eslint/parser": "^8.75.0",
+		"@typescript-eslint/parser": "^8.79.0",
 		"eslint": "^10.16.0",
 		"eslint-plugin-astro": "^3.2.3",
 		"prettier": "^3.10.2",
